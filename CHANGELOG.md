@@ -8,6 +8,8 @@ Hence, occasionally changes will be backwards incompatible (although they will a
 
 ## [Unreleased]
 
+## [0.10.10] - 2027-01-01
+
 ## [0.10.9] - 2026-12-02
 
 ### Fixed
